@@ -2,7 +2,7 @@
 
 Code and results for *Classification under Source-Specific Feature Staleness: A Freshness-Aware
 Study of Early Student-Withdrawal Recognition* (Tolulope Oladipo, Sreenivasan Ramasamy
-Ramamurthy and Avijoy Chakma, Bowie State University), ICICIP 2027.
+Ramamurthy and Avijoy Chakma, Bowie State University), IEEE ICICIP 2027.
 
 The question: at day 28 of a course, how much does withdrawal recognition lose when
 VLE activity and assessment submissions arrive late, each by 0, 1, 3, 7 or 14 days,
