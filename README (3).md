@@ -7,6 +7,8 @@ Ramamurthy and Avijoy Chakma, Bowie State University), IEEE ICICIP 2027.
 The question: at day 28 of a course, how much does withdrawal recognition lose when
 VLE activity and assessment submissions arrive late, each by 0, 1, 3, 7 or 14 days,
 and does telling the model how old each source is help beyond training on delayed data?
+Day 28 is the primary analysis, with three classifiers. The gradient-boosting model is also
+evaluated at days 14 and 42 to test whether the answer depends on when the prediction is made.
 
 ## Download
 
@@ -14,7 +16,7 @@ The complete repository is in `updated-oulad-feature-staleness.zip`, attached to
 latest release of this repository (see **Releases** on the right of this page). Unzip it
 and work inside the `updated-oulad-feature-staleness` folder. That folder has its own `README.md` with the
 full protocol, file layout, results and a table showing which command and results file
-produce each table and figure in the IEEE ICICIP 2027 paper.
+produce each table and figure in the ICICIP 2027 paper.
 
 ## Contents of the zip
 
