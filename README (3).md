@@ -14,7 +14,7 @@ The complete repository is in `updated-oulad-feature-staleness.zip`, attached to
 latest release of this repository (see **Releases** on the right of this page). Unzip it
 and work inside the `updated-oulad-feature-staleness` folder. That folder has its own `README.md` with the
 full protocol, file layout, results and a table showing which command and results file
-produce each table and figure in the ICICIP 2027 paper.
+produce each table and figure in the IEEE ICICIP 2027 paper.
 
 ## Contents of the zip
 
