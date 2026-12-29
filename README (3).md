@@ -2,7 +2,7 @@
 
 Code and results for *Classification under Source-Specific Feature Staleness: A Freshness-Aware
 Study of Early Student-Withdrawal Recognition* (Tolulope Oladipo, Sreenivasan Ramasamy
-Ramamurthy and Avijoy Chakma, Bowie State University), IEEE ICICIP 2027.
+Ramamurthy and Appolo Tankeh, Bowie State University), IEEE ICICIP 2027.
 
 The question: at day 28 of a course, how much does withdrawal recognition lose when
 VLE activity and assessment submissions arrive late, each by 0, 1, 3, 7 or 14 days,
@@ -40,7 +40,8 @@ make data                            # downloads OULAD (or uses data/oulad/) and
 make test                            # pipeline checks
 make all                             # both training conditions, bootstrap summaries, tables, verification
 make stage4                          # Stage 4 experiments, about 2.5 hours on 2 CPU cores
-make figures                         # Figs. 1 to 3, Times-style text at 8 pt (Fig. 1 needs pdflatex)
+make figures                         # Figs. 1 to 3, Times New Roman at 8 pt (Fig. 1 needs XeLaTeX)
+make figures-saved                   # the same figures without OULAD, from saved results
 make reviewer                        # Section VI-D: source-consistent overdue feature and weighted scenarios
 make heterogeneous                   # Section VI-E: record-specific, correlated and course-level delays
 make cutoffs                         # Section VI-E: days 14 and 42 (run in a separate copy)
